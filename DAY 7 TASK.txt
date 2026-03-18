@@ -1,0 +1,17 @@
+Q1)   Learn the difference between unordered (<ul>) and ordered (<ol>) lists. Create shopping list and steps list. 
+ANS:  UNORDERED LIST:
+           In HTML unordered list can be defined as the list of items which displays the content with bullet points. so, basically the items will show as unordered format. 
+           example: 
+	   <ul> <li>apple</li>
+	   <li>apple</li>
+	   <li>apple</li> </ul>
+      ORDERED LIST:
+           Ordered list can be defined as the list of items which are shown in ordered format. 
+           example:  
+ 	   <ol> <li>apple</li>
+	   <li>apple</li>
+	   <li>apple</li> </ol>
+
+
+Q4)   Add headers to tables using <th>. Compare difference between <td> and <th>.
+ANS:  <th> tag is used to display like titles of columns or rows and <td> tag is used to display data or values of the table header.

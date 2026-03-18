@@ -1,0 +1,57 @@
+<!--Practice table attributes: colspan, rowspan, and add borders, cell spacing, and padding with CSS.-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Table Practice</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin: 20px;
+        }
+
+        th,
+        td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Table with Colspan and Rowspan</h2>
+
+    <table>
+        <tr>
+            <th>S.NO</th>
+            <th colspan="2">Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Akash</td>
+            <td rowspan="2">Kumar</td>
+            <td rowspan="2">21</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Rakesh</td>
+
+        </tr>
+        <tr>
+            <td>3</td>
+            <td colspan="2">Malini</td>
+            <td>23</td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
